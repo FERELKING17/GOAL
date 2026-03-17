@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Detail Team - Match Detail",
+    "id": "307:4507",
+    "type": "FRAME",
+    "width": 375.0,
+    "height": 812.0
+  },
+  {
+    "name": "Detail Team - Line Up",
+    "id": "349:4753",
+    "type": "FRAME",
+    "width": 375.0,
+    "height": 812.0
+  },
+  {
+    "name": "Profile Screen",
+    "id": "327:5988",
+    "type": "FRAME",
+    "width": 375.0,
+    "height": 812.0
+  },
+  {
+    "name": "Article Detail",
+    "id": "376:5339",
+    "type": "FRAME",
+    "width": 375.0,
+    "height": 812.0
+  },
+  {
+    "name": "Splash Screen",
+    "id": "298:4353",
+    "type": "FRAME",
+    "width": 375.0,
+    "height": 812.0
+  },
+  {
+    "name": "Login Screen",
+    "id": "298:4370",
+    "type": "FRAME",
+    "width": 375.0,
+    "height": 812.0
+  },
+  {
+    "name": "Search Screen",
+    "id": "298:4393",
+    "type": "FRAME",
+    "width": 375.0,
+    "height": 812.0
+  },
+  {
+    "name": "Splash Screen 2",
+    "id": "298:4527",
+    "type": "FRAME",
+    "width": 375.0,
+    "height": 812.0
+  },
+  {
+    "name": "Home Screen",
+    "id": "321:4598",
+    "type": "FRAME",
+    "width": 375.0,
+    "height": 812.0
+  },
+  {
+    "name": "Standings Screen",
+    "id": "358:6105",
+    "type": "FRAME",
+    "width": 375.0,
+    "height": 812.0
+  },
+  {
+    "name": "Standings Detail",
+    "id": "347:5834",
+    "type": "FRAME",
+    "width": 375.0,
+    "height": 812.0
+  },
+  {
+    "name": "Explore Screen",
+    "id": "361:4961",
+    "type": "FRAME",
+    "width": 375.0,
+    "height": 812.0
+  }
+]
